@@ -1,4 +1,4 @@
-Diagrama de caso de uso:
+# Diagrama de caso de uso:
 ![](https://i.imgur.com/eQu0aNF.png)
 
 Comprador - Descrição: Este ator é quem compra os itens disponibilizados pela padaria do aplicativo. Usos: Adicionar e deletar itens a sua compra; Envio de proposta corrida para o entregador; Verificação se a corrida for aceita ou recusada pelo entregador; Verificação e confirmação do pedido; Verificação do pagamento; Comunicação com o aplicativo, entregador e padaria; Monitoramento do pedido (Preparo, envio e entrega)
