@@ -14,3 +14,5 @@ Tema: Alguém compra itens de uma padaria que está no aplicativo, o aplicativo 
 6. Descreva quais recursos a equipe dispõe para este desenvolvimento
 7. Identifique os principais critérios de qualidade para o produto: Automação, Facilidade, status sobre o produto(entregue, enviando, confirmado entre outros).
 8. Avalie os riscos: Pedidos falsos, endereços inexistentes.
+
+![](https://i.imgur.com/w4jgUgs.png)
